@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go kart-Welcome</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+         body{
+           
+             background-color: #e7e5e5;
+            font-family: 'Arial', sans-serif; 
+            margin: 0;
+            padding: 0;
+}
+         
+        
+          #container{
+            height: 500px;
+            width: 400px;
+            margin-top: 20px;
+            text-align: center;
+           background-color: #ffffff;
+           border-radius: 15px;
+           transition: all 0.3s ease;
+           margin: 20px;
+           box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            
+            
+        }
+
+        #container:hover {
+          background-color: #f9f8f9; 
+          transform: scale(1.05);      
+          box-shadow: 0 10px 20px rgba(0,0,0,0.2); 
+           cursor: pointer;             
+}
+        
+
+        #containerBox{
+            align-items: center;
+            justify-content: space-between;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px; 
+            padding: 20px;
+            
+        }
+        img{
+            width: 180px;
+            height: 180px;
+         
+            
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+       <div id="GOkart"><strong style="color: red; font-size: 40px;">G</strong><strong>O Kart</strong></div> 
+       <div id="home">Home<a href="home.html"></a></div>
+
+       
+
+    <div id="searchBox">
+         <i class="fa-solid fa-magnifying-glass"></i>
+        
+         <input
+        type="search"
+        id="searchProduct"
+        placeholder="Strat shopping now...">
+        
+
+    </div>
+
+    </div>
+       <div id="About">About Us</div>
+       <div id="cart"><i class="fa-solid fa-cart-shopping"></i></div>
+    </nav>
+    
+
+    <div id="containerBox"></div>
+    
+
+
+
+
+    <script src="home.js"></script>
+</body>
+</html>

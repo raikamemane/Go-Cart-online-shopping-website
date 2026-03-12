@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    height: 90px;
+    width: 100%;
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content:space-around;
+    align-items: center;
+font-size: 25px;
+}
+#home:hover{
+    color: rgb(254, 135, 135);
+}
+#About:hover{
+    color: rgb(254, 135, 135) ;
+}
+#cart:hover{
+    color:  rgb(254, 135, 135);
+}
+
+#searchBox{
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f6;
+    border-radius: 5px;
+    padding: 5px 10px;
+    width: 400px;
+}
+#searchBox i{
+    color:#696e79;
+    font-size: 16px;
+    margin-right: 8px;
+}
+
+#searchBox input{
+   border: none;
+   background: transparent;
+   font-size: 14px;
+   color: #282c3f;
+   flex: 1;
+   outline: none;
+}
+
+/* p{
+    font-size: 15px;
+    position: relative;
+    top: 10px;
+} */
+                        
+h3{      
+    position: relative;               
+    top: 150px;
+    right: 100px;
+}
+
+h5{
+    position: relative;   
+    top: 30px;
+    left: 0px;
+    font-size: 16px;
+   
+}
+h4{
+    position: relative; 
+    top: 20px;
+    font-size: 16px;
+}
+
+h1{
+    font-size: 18px;
+    position: relative;
+    top: 40px;
+    left: 18px;
+}
+h2{
+    font-size: 22px;
+}
+
+#view-btn{
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+#view-btn:hover{
+    background-color: blue;
+}
